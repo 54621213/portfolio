@@ -1,1 +1,0 @@
-window.INITIAL_ALBUMS = [window.CATALOG[0]];
